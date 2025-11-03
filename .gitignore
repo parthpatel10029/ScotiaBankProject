@@ -1,0 +1,29 @@
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ
+.idea/
+*.iml
+
+# Build
+*.log
+
+# Node (if any)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Reports and generated resources
+reports/
+
+# Others
+*.class
+
